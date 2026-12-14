@@ -1,0 +1,6 @@
+{
+  "name": "Kova",
+  "description": "Personal expense, budget, and cashflow tracker with real-time cloud sync, dark mode, tactile haptic controls, and Expo React Native SDK 58 source export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
